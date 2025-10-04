@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">TSDMH252_CSAAP1P5</string>
+
+    <string name="p1t1">Insercion de datos</string>
+    <string name="p1l1">Ingresa tu nombre</string>
+    <string name="p1l2">Ingresa tu  edad</string>
+    <string name="p1h1">Nombre</string>
+    <string name="p1h2">Edad</string>
+    <string name="p1btn1">Confirmar</string>
+
+    <string name="nombre">Nombre:</string>
+    <string name="edad">Edad:</string>
+    <string name="numero">Numero Telefonico:</string>
+    <string name="correo">Correo Electronico:</string>
+
+
+    <string name="p2t1">Insercion de datos</string>
+    <string name="p2btn1">Aceptar</string>
+    <string name="p2btn2">Cancelar</string>
+    <string name="p2l1">Ingresa tu numero telefonico</string>
+    <string name="p2l2">Ingresa tu correo electronico</string>
+    <string name="p2h1">Numero</string>
+    <string name="p2h2">Correo</string>
+
+
+
+
+</resources>
